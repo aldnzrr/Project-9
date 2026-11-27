@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ALDEN Studio — Branding, UI/UX, Web & Digital Strategy</title>
+  <meta name="description" content="ALDEN Studio is an independent agency crafting brands, interfaces, websites and digital strategy." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23111'/%3E%3Cpath d='M20 7 31 33h-5l-2.3-6h-7.4L14 33H9L20 7Zm0 10-2.2 6h4.4L20 17Z' fill='%23E5BB5C'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- ============ LOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__row">
+      <div class="loader__side loader__side--left">
+        <p class="loader__big">ALDEN</p>
+        <p class="loader__small">Make it matter</p>
+      </div>
+      <div class="loader__side loader__side--right">
+        <p class="loader__small">Independent Creative Studio</p>
+        <p class="loader__big">STUDIO</p>
+      </div>
+    </div>
+    <p class="loader__count"><span id="loaderCount">0</span>%</p>
+  </div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero__rings" aria-hidden="true">
+        <div class="ring ring--a"></div>
+        <div class="ring ring--b"></div>
+      </div>
+      <canvas class="hero__dither" id="dither" aria-hidden="true"></canvas>
+
+      <header class="nav">
+        <a href="#top" class="nav__logo" aria-label="ALDEN Studio home">
+          <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true">
+            <path d="M20 4 34 36h-6.2l-2.8-7.2h-10L12.2 36H6L20 4Zm0 12.5-3.1 7.8h6.2L20 16.5Z" fill="#fff"/>
+            <circle cx="20" cy="20" r="18.5" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="2 3"/>
+          </svg>
+        </a>
+        <nav class="nav__links" aria-label="Main">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#services">Services</a>
+        </nav>
+        <a class="btn btn--dark" href="#contact">Let’s Talk <span class="btn__arrow">↗</span></a>
+      </header>
+
+      <div class="hero__copy">
+        <h1 class="hero__title reveal-up">ALDEN</h1>
+        <p class="hero__role reveal-up" style="--d:.1s">Brand &amp; Digital Studio<br />for ambitious brands.</p>
+      </div>
+      <p class="hero__lede reveal-up" style="--d:.2s">We are a design-led agency that turns ideas into brands, interfaces and websites people remember, and strategy that makes them grow.</p>
+      <p class="hero__title hero__title--b reveal-up" style="--d:.15s" aria-hidden="true">STUDIO</p>
+
+      <div class="hero__fade" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <p class="label">About us</p>
+      <p class="about__text" id="aboutText">
+        For over <b class="about__hl">8 years<sup>+</sup> of crafting</b> we have helped brands
+        <span class="chips" aria-hidden="true"><i class="chip chip--1">N</i><i class="chip chip--2">P</i><i class="chip chip--3">R</i></span>
+        stand out through <b>design</b> <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20 14 10m-3-3 3-3 6 6-3 3M4 20l3-1 7-7-2-2-7 7-1 3Z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+        and <b>code</b> <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        that turn attention into <b>growth</b>
+      </p>
+
+      <div class="trusted">
+        <div class="trusted__intro">
+          <p class="label">Trusted by forward-thinking brands</p>
+          <h2 class="h2">Making good brands<br />unforgettable</h2>
+          <p class="muted">The difference between good and great is in the details. Let’s build something people love together.</p>
+          <a class="btn btn--dark" href="#contact">Book a Call <span class="btn__arrow">↗</span></a>
+        </div>
+
+        <div class="spiral" aria-label="Clients we have worked with" role="list">
+          <div class="spiral__helix" id="helix"></div>
+        </div>
+
+        <ul class="stats">
+          <li><span class="stats__num"><span data-count="60">0</span>+</span><span class="stats__lbl">Brands Built<br />&amp; Refreshed</span></li>
+          <li><span class="stats__num"><span data-count="120">0</span>+</span><span class="stats__lbl">Websites &amp;<br />Apps Shipped</span></li>
+          <li><span class="stats__num"><span data-count="3.2" data-dec="1">0</span>x</span><span class="stats__lbl">Avg. Conversion<br />Uplift</span></li>
+          <li><span class="stats__num"><span data-count="14">0</span></span><span class="stats__lbl">Design Awards<br />&amp; Features</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="work" id="work">
+      <p class="label">Selected case studies</p>
+
+      <article class="case">
+        <div class="case__head">
+          <div>
+            <h3 class="h3">Nusa Coffee</h3>
+            <p class="case__sum">A full rebrand for a 12-outlet coffee chain that lifted repeat visits by 48% in one quarter.</p>
+          </div>
+          <div class="case__side">
+            <p class="muted">Brand strategy, identity system, packaging and in-store experience, rolled out across every outlet in 10 weeks.</p>
+            <a class="btn btn--dark" href="#contact">Learn More <span class="btn__arrow">↗</span></a>
+          </div>
+        </div>
+        <div class="case__body">
+          <div class="case__visual case__visual--brand">
+            <div class="cv-brand">
+              <div class="cv-brand__cup">
+                <span class="cv-steam" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span>nusa<em>.</em></span>
+              </div>
+              <div class="cv-brand__swatches"><i></i><i></i><i></i><i></i></div>
+              <p class="cv-brand__type">Aa</p>
+              <svg class="cv-stamp" viewBox="0 0 120 120" aria-hidden="true">
+                <defs><path id="stampPath" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1 -88 0"/></defs>
+                <circle cx="60" cy="60" r="56" fill="#2b1d10"/>
+                <text><textPath href="#stampPath">FRESHLY ROASTED • NUSA COFFEE • EST 2019 •</textPath></text>
+                <circle cx="60" cy="60" r="16" fill="#e5bb5c"/>
+              </svg>
+            </div>
+            <span class="case__tag">Branding</span>
+          </div>
+          <div class="case__aside">
+            <div class="stat-card"><p class="stat-card__num">+<span data-count="48">0</span>%</p><p class="muted">Repeat Visits</p></div>
+            <figure class="quote">
+              <p class="quote__title">They gave our brand a soul we didn’t know it had</p>
+              <blockquote>ALDEN listened before they designed. The new identity feels like us, only sharper.</blockquote>
+              <figcaption><span class="avatar">R</span><span><b>Rina Pratama</b><br /><small>Founder, Nusa Coffee</small></span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__head">
+          <div>
+            <h3 class="h3">Payly</h3>
+            <p class="case__sum">Redesigned a fintech app’s onboarding and cut sign-up drop-off by 37% in six weeks.</p>
+          </div>
+          <div class="case__side">
+            <p class="muted">UX research, design system and high-fidelity UI for iOS and Android, validated with 40+ user tests.</p>
+            <a class="btn btn--dark" href="#contact">Learn More <span class="btn__arrow">↗</span></a>
+          </div>
+        </div>
+        <div class="case__body">
+          <div class="case__visual case__visual--ui">
+            <div class="cv-phone">
+              <div class="cv-phone__bar"></div>
+              <p class="cv-phone__hi">Good morning, Dimas</p>
+              <p class="cv-phone__bal">Rp 12.480.000</p>
+              <div class="cv-phone__row"><i></i><i></i><i></i><i></i></div>
+              <div class="cv-phone__card"></div>
+              <div class="cv-phone__list"><span></span><span></span><span></span></div>
+            </div>
+            <div class="cv-phone cv-phone--back"></div>
+            <span class="case__tag">UI/UX Design</span>
+          </div>
+          <div class="case__aside">
+            <div class="stat-card"><p class="stat-card__num">−<span data-count="37">0</span>%</p><p class="muted">Onboarding Drop-off</p></div>
+            <figure class="quote">
+              <p class="quote__title">Speed and craft in the same team is rare</p>
+              <blockquote>Every design decision came with a reason and a test result. Our users noticed immediately.</blockquote>
+              <figcaption><span class="avatar">A</span><span><b>Adit Wirawan</b><br /><small>Head of Product, Payly</small></span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__head">
+          <div>
+            <h3 class="h3">Rumah Kayu</h3>
+            <p class="case__sum">Built a headless e-commerce site for a furniture maker and grew online conversion 2.4x.</p>
+          </div>
+          <div class="case__side">
+            <p class="muted">Next.js storefront, CMS integration, SEO and performance work, plus a paid-social launch strategy.</p>
+            <a class="btn btn--dark" href="#contact">Learn More <span class="btn__arrow">↗</span></a>
+          </div>
+        </div>
+        <div class="case__body">
+          <div class="case__visual case__visual--web">
+            <div class="cv-browser">
+              <div class="cv-browser__top"><i></i><i></i><i></i><span>rumahkayu.id</span></div>
+              <div class="cv-browser__view">
+                <div class="cv-browser__page">
+                  <div class="cv-browser__nav"><b>Rumah Kayu</b><span></span><span></span><span></span><em>Cart <i>2</i></em></div>
+                  <div class="cv-browser__hero">
+                    <div>
+                      <p>Crafted to<br />last generations.</p>
+                      <span class="cv-browser__btn">Shop now</span>
+                    </div>
+                    <div class="cv-browser__img"></div>
+                  </div>
+                  <div class="cv-browser__grid">
+                    <i><b></b></i><i><b></b></i><i><b></b></i>
+                    <i><b></b></i><i><b></b></i><i><b></b></i>
+                  </div>
+                  <div class="cv-browser__banner">Free delivery across Java</div>
+                </div>
+              </div>
+              <span class="cv-cursor" aria-hidden="true"></span>
+            </div>
+            <span class="case__tag">Web Development</span>
+          </div>
+          <div class="case__aside">
+            <div class="stat-card"><p class="stat-card__num"><span data-count="2.4" data-dec="1">0</span>x</p><p class="muted">Online Conversion</p></div>
+            <figure class="quote">
+              <p class="quote__title">Our site finally sells as well as our showroom</p>
+              <blockquote>Fast, beautiful and easy for our team to update. Sales from organic search doubled.</blockquote>
+              <figcaption><span class="avatar">B</span><span><b>Bagus Santoso</b><br /><small>CEO, Rumah Kayu</small></span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <p class="label label--center">What we do</p>
+      <h2 class="h2 h2--center">Four disciplines.<br />One obsession with craft.</h2>
+
+      <ul class="fan" id="fan">
+        <li class="fan__card" style="--i:0">
+          <span class="fan__mark">A</span>
+          <span class="fan__icon"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+          <h3>Branding</h3>
+          <p>Identities with a story, a system and a spine.</p>
+        </li>
+        <li class="fan__card" style="--i:1">
+          <span class="fan__mark">A</span>
+          <span class="fan__icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M4 9h16M9 9v11" stroke="#fff" stroke-width="1.6"/></svg></span>
+          <h3>UI/UX Design</h3>
+          <p>Interfaces people understand at first tap.</p>
+        </li>
+        <li class="fan__card" style="--i:2">
+          <span class="fan__mark">A</span>
+          <span class="fan__icon"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Web Development</h3>
+          <p>Fast, accessible sites built to scale.</p>
+        </li>
+        <li class="fan__card" style="--i:3">
+          <span class="fan__mark">A</span>
+          <span class="fan__icon"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l4-4 3 3 5-6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Digital Strategy</h3>
+          <p>Plans that turn attention into revenue.</p>
+        </li>
+      </ul>
+      <div class="services__arc" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ CONTACT / FOOTER ============ -->
+    <footer class="footer" id="contact">
+      <p class="label label--center">Have a project in mind?</p>
+      <h2 class="footer__name">ALDEN Studio</h2>
+      <p class="footer__motto">Make it matter.</p>
+      <a class="mail" href="mailto:hello@aldenstudio.co">
+        <span class="mail__icon"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M3 11 21 3l-8 18-2-8-8-2Z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+        <span class="mail__text">hello@aldenstudio.co</span>
+        <span class="mail__copy" id="copyMail" role="button" tabindex="0" aria-label="Copy email">Copy</span>
+      </a>
+      <nav class="footer__social" aria-label="Social">
+        <a href="#">Instagram</a><a href="#">Dribbble</a><a href="#">Behance</a><a href="#">LinkedIn</a>
+      </nav>
+      <p class="footer__copy">© 2026 ALDEN Studio. All rights reserved.</p>
+      <div class="footer__glow" aria-hidden="true"></div>
+    </footer>
+  </main>
+
+  <script src="vendor/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
